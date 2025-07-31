@@ -10,6 +10,7 @@ export default defineUserConfig({
   description: "A blog demo for vuepress-theme-hope",
 
   theme,
+  head: [["link", { rel: "icon", href: "/english/favicon.ico" }]],
 
   // Enable it with pwa
   // shouldPrefetch: false,
