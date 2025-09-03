@@ -1,5 +1,5 @@
 ---
-title: NCE 4
+title: 素菜
 index: false
 icon: twemoji:green-book
 category:

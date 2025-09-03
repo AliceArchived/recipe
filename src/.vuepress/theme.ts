@@ -4,7 +4,7 @@ import navbar from "./navbar.js";
 import sidebar from "./sidebar.js";
 
 export default hopeTheme({
-  hostname: "https://alicearchived.github.io/english/",
+  hostname: "https://alicearchived.github.io/recipe/",
 
   author: {
     name: "Alice",
@@ -13,7 +13,7 @@ export default hopeTheme({
 
   logo: "logo.svg",
 
-  repo: "AliceArchived/english",
+  repo: "AliceArchived/recipe",
 
   docsDir: "src",
 
@@ -36,18 +36,6 @@ export default hopeTheme({
     },
   },
 
-  // blog: {
-  //   description: "A programmer",
-  //   intro: "/intro.html",
-  //   medias: {
-  //     GitHub: "https://example.com",
-  //     Gmail: "mailto:info@example.com",
-  //     VuePressThemeHope: {
-  //       icon: "https://theme-hope-assets.vuejs.press/logo.svg",
-  //       link: "https://theme-hope.vuejs.press",
-  //     },
-  //   },
-  // },
   editLink: false,
 
   metaLocales: {
@@ -145,62 +133,5 @@ export default hopeTheme({
     icon: {
       prefix: "fa6-solid:",
     },
-
-    // install @vuepress/plugin-pwa and uncomment these if you want a PWA
-    // pwa: {
-    //   favicon: "/favicon.ico",
-    //   cacheHTML: true,
-    //   cacheImage: true,
-    //   appendBase: true,
-    //   apple: {
-    //     icon: "/assets/icon/apple-icon-152.png",
-    //     statusBarColor: "black",
-    //   },
-    //   msTile: {
-    //     image: "/assets/icon/ms-icon-144.png",
-    //     color: "#ffffff",
-    //   },
-    //   manifest: {
-    //     icons: [
-    //       {
-    //         src: "/assets/icon/chrome-mask-512.png",
-    //         sizes: "512x512",
-    //         purpose: "maskable",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-mask-192.png",
-    //         sizes: "192x192",
-    //         purpose: "maskable",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-512.png",
-    //         sizes: "512x512",
-    //         type: "image/png",
-    //       },
-    //       {
-    //         src: "/assets/icon/chrome-192.png",
-    //         sizes: "192x192",
-    //         type: "image/png",
-    //       },
-    //     ],
-    //     shortcuts: [
-    //       {
-    //         name: "Demo",
-    //         short_name: "Demo",
-    //         url: "/demo/",
-    //         icons: [
-    //           {
-    //             src: "/assets/icon/guide-maskable.png",
-    //             sizes: "192x192",
-    //             purpose: "maskable",
-    //             type: "image/png",
-    //           },
-    //         ],
-    //       },
-    //     ],
-    //   },
-    // },
   },
 });
